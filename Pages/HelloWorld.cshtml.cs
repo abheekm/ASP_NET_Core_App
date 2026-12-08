@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace ASP_NET_Core_App.Pages
 {
-    public class HelloWorldModel : PageModel
+    public class HelloWorldModel  PageModel
     {
         public void OnGet()
         {
