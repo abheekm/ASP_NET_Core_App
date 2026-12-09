@@ -21,4 +21,9 @@ app.UseAuthorization();
 
 app.MapRazorPages();
 
+// Intentional bug for SonarQube testing
+int number = 10;
+int divisor = 0;
+int result = number / divisor;
+
 app.Run();
