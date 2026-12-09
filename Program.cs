@@ -4,10 +4,6 @@ builder.Services.AddRazorPages();
 
 var app = builder.Build();
 
-// Intentional security issues for SonarQube testing
-string password = "Admin@123456";
-string connectionString = "Server=localhost;Database=TestDB;User Id=admin;Password=Admin@123456;";
-
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
 {
@@ -25,14 +21,11 @@ app.UseAuthorization();
 
 app.MapRazorPages();
 
-// Intentional weak cryptographic practice
-using var md5 = System.Security.Cryptography.MD5.Create();
-byte[] hash = md5.ComputeHash(
-    System.Text.Encoding.UTF8.GetBytes(password)
-);
+// Intentional null reference bug
+string? userName = null;
 
-Console.WriteLine(password);
-Console.WriteLine(connectionString);
-Console.WriteLine(Convert.ToBase64String(hash));
+int userNameLength = userName.Length;
+
+Console.WriteLine(userNameLength);
 
 app.Run();
