@@ -21,11 +21,4 @@ app.UseAuthorization();
 
 app.MapRazorPages();
 
-// Intentional null reference bug
-string? userName = null;
-
-int userNameLength = userName.Length;
-
-Console.WriteLine(userNameLength);
-
 app.Run();
