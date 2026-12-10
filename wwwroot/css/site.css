@@ -20,16 +20,3 @@ html {
 body {
   margin-bottom: 60px;
 }
-
-/* Deliberate CSS issues for SonarQube testing */
-.bad-empty {
-}
-
-.bad-duplicate {
-    color: red;
-    color: blue;
-}
-
-.bad-color {
-    color: #ff00zz;
-}
