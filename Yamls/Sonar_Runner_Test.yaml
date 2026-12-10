@@ -1,0 +1,47 @@
+name: ASP NET Core App
+description: ""
+settings:
+  disableCache: false
+  vcs-steps:
+  - id: 4bcb846f-07d0-4dc9-bb24-c8a100fb3e79
+    key: vcs_git
+    name: vcs
+    disabled: false
+    args:
+      authType: anonymous
+      branch: master
+      checkoutDir: ""
+      url: https://github.com/abheekm/ASP_NET_Core_App.git
+    argsProtected: {}
+  build-steps:
+  - id: 81f47d03-8add-5e14-9976-339771fbaaf2
+    key: runner_sonarqube
+    name: Sonar check
+    disabled: false
+    workDir: ""
+    args:
+      artifactDir: ./Reports
+      projectKey: ""
+      projectPolicy: create-private
+      qualityGatePolicy: report-only
+      serverUrl: http://172.25.10.15:9000/
+      sourceDir: .
+      timeoutSeconds: 300
+    argsProtected:
+      token: '#bn_protected#0e/H9l7XIkktl2SkGfSiD3YZJ5aecpjkLcSHMaMXc9eUnGQVh12jage2gFeFq4BKy11wGXlVMFD4el+4GKXEGaurSRUQ7kby'
+  - id: fab9272c-13d2-4ed0-a69e-29ecf96bc030
+    key: runner_cmd
+    name: Build
+    disabled: false
+    workDir: ""
+    args:
+      commands: dotnet build ASP_NET_Core_App.sln
+      continueOnError: false
+      successExitCode: 0
+    argsProtected: {}
+  agentRequirements:
+  - parameterName: env.BN_AGENT_NAME
+    operator: equals
+    value: agent-linux-01
+  artifacts: []
+  variables: []
