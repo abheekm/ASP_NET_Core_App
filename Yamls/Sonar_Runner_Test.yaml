@@ -28,7 +28,7 @@ settings:
       sourceDir: .
       timeoutSeconds: 300
     argsProtected:
-      token: '#bn_protected#0e/H9l7XIkktl2SkGfSiD3YZJ5aecpjkLcSHMaMXc9eUnGQVh12jage2gFeFq4BKy11wGXlVMFD4el+4GKXEGaurSRUQ7kby'
+      token: 'squ_9b1cca4a778fb465fa0488307c78e7329871dd6b'
   - id: fab9272c-13d2-4ed0-a69e-29ecf96bc030
     key: runner_cmd
     name: Build
