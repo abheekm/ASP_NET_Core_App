@@ -178,6 +178,7 @@ if (!app.Environment.IsDevelopment())
 //Add comment 154 - saurabh
 //Add comment 155 - saurabh
 //Add comment 156 - saurabh
+//Add comment 157 - saurabh
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 
